@@ -27,7 +27,7 @@ function App() {
   return (
     <AppWrapper>
       <GlobalStyles />
-      <Logo src="/public/images/logo.svg" alt="logo" />
+      <Logo src="/images/logo.svg" alt="logo" />
       <Calculator />
     </AppWrapper>
   );
